@@ -1,0 +1,12 @@
+C:\Users\theio\source\repos\LearningDay2\LearningDay2\bin\Debug\LearningDay2.exe.config
+C:\Users\theio\source\repos\LearningDay2\LearningDay2\bin\Debug\LearningDay2.exe
+C:\Users\theio\source\repos\LearningDay2\LearningDay2\bin\Debug\LearningDay2.pdb
+C:\Users\theio\source\repos\LearningDay2\LearningDay2\bin\Debug\LearningDay2.xml
+C:\Users\theio\source\repos\LearningDay2\LearningDay2\obj\Debug\LearningDay2.vbproj.AssemblyReference.cache
+C:\Users\theio\source\repos\LearningDay2\LearningDay2\obj\Debug\LearningDay2.Resources.resources
+C:\Users\theio\source\repos\LearningDay2\LearningDay2\obj\Debug\LearningDay2.vbproj.GenerateResource.cache
+C:\Users\theio\source\repos\LearningDay2\LearningDay2\obj\Debug\LearningDay2.vbproj.CoreCompileInputs.cache
+C:\Users\theio\source\repos\LearningDay2\LearningDay2\obj\Debug\LearningDay2.exe
+C:\Users\theio\source\repos\LearningDay2\LearningDay2\obj\Debug\LearningDay2.xml
+C:\Users\theio\source\repos\LearningDay2\LearningDay2\obj\Debug\LearningDay2.pdb
+C:\Users\theio\source\repos\LearningDay2\LearningDay2\obj\Debug\LearningDay2.exe.config
